@@ -57,7 +57,7 @@ export default function SlideContact({ direction }) {
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
           >
-            Send Message (Soon)
+            Send Message
           </motion.button>
         </motion.div>
       </motion.div>
